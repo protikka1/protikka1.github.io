@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (auditBtn && domainInput && auditOutput) {
     auditBtn.addEventListener('click', () => {
-      const domain = domainInput.value.trim() || 'eporth.org';
+      const domain = domainInput.value.trim() || 'safehaven.eporth.org';
       auditOutput.textContent = `[~] Querying root nameservers for ${domain}...\n[~] Checking MX routing...\n[~] Parsing SPF & DKIM keys...`;
       auditBtn.disabled = true;
 
